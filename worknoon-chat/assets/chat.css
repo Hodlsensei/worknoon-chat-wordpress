@@ -1,0 +1,58 @@
+.worknoon-chat-wrap {
+    display: flex;
+    flex-direction: column;
+    background: #16161f;
+    border: 1px solid #2a2a38;
+    border-radius: 16px;
+    overflow: hidden;
+    font-family: 'DM Sans', sans-serif;
+    color: #f0f0f8;
+}
+.wn-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    background: #111118;
+    border-bottom: 1px solid #2a2a38;
+}
+.wn-chat-header-icon { font-size: 22px; }
+.wn-chat-title { font-weight: 700; font-size: 15px; }
+.wn-chat-status { font-size: 12px; color: #8888aa; }
+.wn-chat-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #0a0a0f;
+}
+.wn-chat-loading { color: #8888aa; font-size: 13px; text-align: center; margin: auto; }
+.wn-msg { max-width: 75%; padding: 10px 14px; border-radius: 16px; font-size: 14px; line-height: 1.5; }
+.wn-msg-sent { align-self: flex-end; background: #6c63ff; color: white; border-radius: 16px 16px 4px 16px; }
+.wn-msg-recv { align-self: flex-start; background: #1e1e2a; border: 1px solid #2a2a38; border-radius: 16px 16px 16px 4px; }
+.wn-msg-time { font-size: 10px; opacity: 0.6; margin-top: 4px; }
+.wn-chat-input-wrap {
+    display: flex;
+    gap: 8px;
+    padding: 12px 16px;
+    background: #111118;
+    border-top: 1px solid #2a2a38;
+}
+.wn-chat-input {
+    flex: 1;
+    background: #0a0a0f;
+    border: 1px solid #2a2a38;
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: #f0f0f8;
+    font-size: 14px;
+    outline: none;
+}
+.wn-btn { background: #6c63ff; color: white; border: none; border-radius: 8px; padding: 10px 16px; cursor: pointer; font-size: 14px; font-weight: 600; text-decoration: none; display: inline-block; }
+.wn-btn:hover { background: #7c74ff; }
+.wn-btn-send { flex-shrink: 0; }
+.wn-chat-auth { padding: 40px; text-align: center; }
+.wn-chat-auth p { color: #8888aa; margin-bottom: 16px; }
+.wn-chat-context { padding: 8px 16px; background: #1e1e2a; font-size: 12px; color: #8888aa; border-top: 1px solid #2a2a38; }
